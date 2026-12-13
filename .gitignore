@@ -1,0 +1,15 @@
+# dataset skip
+data/
+
+# model weights
+*.weights.h5
+*.h5
+
+# vscode extension files
+.github/
+
+# mac jup and python junk
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.vscode/
